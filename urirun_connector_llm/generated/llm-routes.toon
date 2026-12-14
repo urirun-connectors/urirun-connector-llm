@@ -1,0 +1,6 @@
+# wellmanifest.registry/toon@1 projection=LLM_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[4]{id,uri,source_kind,effects}:
+  llm://host/chat/command/complete,llm://host/chat/command/complete,connector,write
+  llm://host/doctor/query/report,llm://host/doctor/query/report,connector,read
+  llm://host/model/query/list,llm://host/model/query/list,connector,read
+  llm://host/vision/command/ocr,llm://host/vision/command/ocr,connector,write
